@@ -1,0 +1,27 @@
+{
+  "name": "practice-writing-unittests-timothy-m",
+  "version": "1.0.0",
+  "description": "",
+  "main": "cart.js",
+  "directories": {
+    "test": "tests"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TMcMurtry/practice-writing-unitTests-timothy-m.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TMcMurtry/practice-writing-unitTests-timothy-m/issues"
+  },
+  "homepage": "https://github.com/TMcMurtry/practice-writing-unitTests-timothy-m#readme"
+}
